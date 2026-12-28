@@ -1,0 +1,61 @@
+{
+  "sentences": 1607,
+  "micro_f1": 0.95,
+  "macro_f1": 0.796,
+  "any_label": {
+    "precision": 0.788,
+    "recall": 0.843,
+    "f1": 0.815
+  },
+  "labels": {
+    "limited-liability": {
+      "precision": 0.737,
+      "recall": 0.737,
+      "f1": 0.737,
+      "sentences": 38
+    },
+    "ended-by-them": {
+      "precision": 0.623,
+      "recall": 0.868,
+      "f1": 0.725,
+      "sentences": 38
+    },
+    "changed-by-them": {
+      "precision": 0.793,
+      "recall": 0.605,
+      "f1": 0.687,
+      "sentences": 38
+    },
+    "content-removed": {
+      "precision": 0.611,
+      "recall": 0.846,
+      "f1": 0.71,
+      "sentences": 13
+    },
+    "agree-by-using": {
+      "precision": 0.826,
+      "recall": 0.826,
+      "f1": 0.826,
+      "sentences": 23
+    },
+    "their-law": {
+      "precision": 0.8,
+      "recall": 0.923,
+      "f1": 0.857,
+      "sentences": 13
+    },
+    "their-court": {
+      "precision": 0.882,
+      "recall": 0.938,
+      "f1": 0.909,
+      "sentences": 16
+    },
+    "arbitration": {
+      "precision": 0.583,
+      "recall": 1.0,
+      "f1": 0.737,
+      "sentences": 7
+    }
+  },
+  "features": 16043
+}

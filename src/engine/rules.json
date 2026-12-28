@@ -1,0 +1,86 @@
+[
+  {
+    "id": "renews-itself",
+    "pattern": "\\b(auto(matic(ally)?)?[- ]?renew(s|ed|al|als|ing)?\\b|renews? automatically|automatically (be )?(renew|extend)|(shall|will) (be )?(renew(ed)?|extend(ed)?) (automatically|for (successive|additional|further)))"
+  },
+  {
+    "id": "late-fee",
+    "pattern": "\\b(late (payment )?(fee|charge|penalty)s?|(late|overdue|past due) .{0,60}\\b(interest|penalty)|liquidated damages (of|equal|in the amount)|(charge|bear|pay|accrue)s? (\\w+ ){0,4}interest at)",
+    "not": "perjury|\\bnot (generate|bear|incur)|\\bno late"
+  },
+  {
+    "id": "no-refund",
+    "pattern": "\\b(non[- ]?refundable|no refunds?|(not|never) (\\w+ ){0,5}refund(s|ed|able)?\\b)"
+  },
+  {
+    "id": "price-rise",
+    "pattern": "\\b(may|can|will|right to|discretion to) (\\w+,? ){0,5}(change|increase|adjust|modify|raise|revise) (\\w+ ){0,4}(price|fee|rent|rate|charge)s?\\b",
+    "not": "\\b(you|tenant|member|customer) (may|can) (change|increase|adjust|raise)|\\b(not|never|cannot) (\\w+ ){0,3}(change|increase|adjust|modify|raise)"
+  },
+  {
+    "id": "exit-fee",
+    "pattern": "\\b((pay|charge|charged|incur|owe|subject to|assess)\\b.{0,60}\\b(early|cancell?ation|termination|exit|break)[- ](termination |cancell?ation )?(fee|charge|penalty)|(remain|be|are|is) (\\w+ )?(liable|responsible) for .{0,40}\\b(remaining|balance of|rest of|full term))",
+    "not": "\\b(no|not|without)\\b.{0,40}\\b(fee|charge|penalty)|rebate"
+  },
+  {
+    "id": "deposit-kept",
+    "pattern": "\\bdeposit\\b.{0,120}\\b(forfeit|retain|keep|kept|deduct|withh[eo]ld|non[- ]?refundable)|\\b(forfeit|retain|keep|deduct|withhold)\\w*\\b.{0,80}\\bdeposit\\b",
+    "not": "direct deposit|deposit materials?|copy of|escrow"
+  },
+  {
+    "id": "no-class-action",
+    "pattern": "\\b(class[- ](wide|action)|class,? (member|or representative|and representative)|(waive|give up)s? .{0,60}\\bjury|trial by jury)"
+  },
+  {
+    "id": "you-cover-costs",
+    "pattern": "\\b(?:you|tenant|lessee|member|customer|employee|contractor|consultant|user|undersigned)\\b,? (\\w+,? ){0,6}(indemnify|hold (\\w+ ){0,6}harmless)",
+    "not": "\\bindemnif(y|ied) (by|you\\b)"
+  },
+  {
+    "id": "data-shared",
+    "pattern": "\\b(may|will) (\\w+,? ){0,4}(share|sell|transfer|disclose|pass)\\b.{0,50}\\b(your|personal|member|user) (\\w+ )?(information|data|details)\\b.{0,80}\\b(partner|affiliate|third|advertis|market|compan|other)",
+    "not": "\\b(not|never) (\\w+ ){0,3}(share|sell|transfer|disclose|pass)|\\byou (may|can|will)\\b|in no event|required by|confidential information"
+  },
+  {
+    "id": "content-licence",
+    "pattern": "\\byou\\b (\\w+,? ){0,6}(grant|give)\\b.{0,160}\\b(perpetual|irrevocable|royalty[- ]free|sub-?licens|worldwide)",
+    "not": "\\bwe (\\w+ ){0,3}grant you|power of attorney"
+  },
+  {
+    "id": "no-competing",
+    "pattern": "\\b((shall|will|may|must|agrees?|agree) (\\w+ ){0,3}not\\b.{0,140}\\b(compete with|competing|competitive with|competitor)|non[- ]?compet(e|ition) (period|covenant|clause|obligation|restriction))",
+    "not": "non-?compete.{0,20}applicable"
+  },
+  {
+    "id": "work-is-theirs",
+    "pattern": "\\b((?:you|tenant|lessee|member|customer|employee|contractor|consultant|user|undersigned)\\b.{0,40}\\b(assigns?|transfers?)\\b.{0,60}\\b(right|title|invention|intellectual|work|idea)|(anything|works?|inventions?|ideas?|developments?|materials) .{0,80}\\b(created?|made?|make|developed?|produced?|conceived?)\\b.{0,80}\\b(property of|belongs? to|owned by))",
+    "not": "\\b(not|never|neither|nor)\\b|\\bmay (assign|transfer)|(account|control|agreement|rights or obligations)\\b|entitled to|right to assign|any member"
+  },
+  {
+    "id": "no-criticism",
+    "pattern": "\\b(shall|will|may|must|agrees?|agree) (\\w+ ){0,3}(not|never|refrain)\\b.{0,80}\\b(disparag|derogatory|criticis|criticiz|negative (review|comment|statement))",
+    "not": "\\b(trade-?marks?|marks|brand|products?|name)\\b|in (any|a) manner"
+  },
+  {
+    "id": "rights-waived",
+    "pattern": "\\b((?:you|tenant|lessee|member|customer|employee|contractor|consultant|user|undersigned)|parties)\\b.{0,40}\\b(waive|release|relinquish|give up)s? (\\w+,? ){0,6}(right|claim|protection|demand)",
+    "not": "\\b(not|no) .{0,20}waive|\\bjury\\b"
+  },
+  {
+    "id": "entry-at-will",
+    "pattern": "\\b(landlord|owner|agent|lessor)s?\\b.{0,60}\\b(enter|access|inspect)\\b.{0,80}\\b(any time|without (\\w+ )?notice|at will)",
+    "not": "\\bnot (enter|access)"
+  },
+  {
+    "id": "repairs-on-you",
+    "pattern": "\\b(tenant|lessee|renter|you)\\b.{0,60}\\b(responsible for|pay for|bear|assume|cost of)\\b.{0,60}\\b(repairs?|maintenance)\\b"
+  },
+  {
+    "id": "pay-back-training",
+    "pattern": "\\b(repay|reimburse|pay back)\\b.{0,80}\\b(training (cost|fee|expense)|(cost|fee|expense)s? of (\\w+ ){0,4}training|relocation|signing|sign-on)"
+  },
+  {
+    "id": "unpaid-hours",
+    "pattern": "\\b(hours|overtime|weekends?)\\b.{0,100}\\b(no|without) (additional|extra|further) (pay|compensation|remuneration)|\\b(no|without) (additional|extra|further) (pay|compensation|remuneration)\\b.{0,60}\\b(hours|overtime|weekends?)"
+  }
+]
