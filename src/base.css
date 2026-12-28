@@ -1,0 +1,72 @@
+:root {
+  --screen: #f1f4f1;
+  --ink: #0e2433;
+  --ink-soft: #536570;
+  --line: #0e243326;
+  /* The colours of an airport scanner: organic, plastic and metal. */
+  --money: 238 120 14;
+  --control: 20 146 78;
+  --rights: 26 86 190;
+
+  --sans: "Archivo Variable", "Arial Narrow", sans-serif;
+  --print: "STIX Two Text", "Times New Roman", serif;
+  --gutter: clamp(16px, 3vw, 48px);
+
+  color: var(--ink);
+  background: var(--screen);
+  font: 16px / 1.45 var(--sans);
+  -webkit-font-smoothing: antialiased;
+  scroll-padding-top: 90px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 3px;
+}
+
+:focus-visible {
+  outline: 3px solid rgb(var(--rights));
+  outline-offset: 2px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    /* biome-ignore-start lint/complexity/noImportantStyles: must beat every component style */
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    scroll-behavior: auto !important;
+    /* biome-ignore-end lint/complexity/noImportantStyles: end of override */
+  }
+}
