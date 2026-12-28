@@ -19,7 +19,7 @@
   },
   {
     "id": "exit-fee",
-    "pattern": "\\b((pay|charge|charged|incur|owe|subject to|assess)\\b.{0,60}\\b(early|cancell?ation|termination|exit|break)[- ](termination |cancell?ation )?(fee|charge|penalty)|(remain|be|are|is) (\\w+ )?(liable|responsible) for .{0,40}\\b(remaining|balance of|rest of|full term))",
+    "pattern": "\\b((pay|charge|charged|incur|owe|subject to|assess)\\b.{0,60}\\b(early|cancell?ation|termination|exit|break)[- ](termination |cancell?ation )?(fee|charge|penalty)|(remains?|be|are|is) (\\w+ )?(liable|responsible) for .{0,40}\\b(remaining|balance of|rest of|full term))",
     "not": "\\b(no|not|without)\\b.{0,40}\\b(fee|charge|penalty)|rebate"
   },
   {
@@ -54,12 +54,12 @@
   {
     "id": "work-is-theirs",
     "pattern": "\\b((?:you|tenant|lessee|member|customer|employee|contractor|consultant|user|undersigned)\\b.{0,40}\\b(assigns?|transfers?)\\b.{0,60}\\b(right|title|invention|intellectual|work|idea)|(anything|works?|inventions?|ideas?|developments?|materials) .{0,80}\\b(created?|made?|make|developed?|produced?|conceived?)\\b.{0,80}\\b(property of|belongs? to|owned by))",
-    "not": "\\b(not|never|neither|nor)\\b|\\bmay (assign|transfer)|(account|control|agreement|rights or obligations)\\b|entitled to|right to assign|any member"
+    "not": "\\b(not|never) (\\w+,? ){0,5}(sell|assign|transfer)|\\b(neither|nor)\\b|\\bmay (assign|transfer)|(account|control|agreement|rights or obligations)\\b|entitled to|right to assign|any member"
   },
   {
     "id": "no-criticism",
     "pattern": "\\b(shall|will|may|must|agrees?|agree) (\\w+ ){0,3}(not|never|refrain)\\b.{0,80}\\b(disparag|derogatory|criticis|criticiz|negative (review|comment|statement))",
-    "not": "\\b(trade-?marks?|marks|brand|products?|name)\\b|in (any|a) manner"
+    "not": "\\b(trade-?marks?|marks|brand|name)\\b|in (any|a) manner"
   },
   {
     "id": "rights-waived",
