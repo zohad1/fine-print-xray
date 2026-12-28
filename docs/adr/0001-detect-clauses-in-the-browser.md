@@ -29,6 +29,8 @@ UNFAIR-ToS holds 9,414 sentences from the terms of 50 online services, labelled 
 
 Published numbers are from the [LexGLUE leaderboard](https://github.com/coastalcph/lex-glue). Micro F1 is high for everyone because most sentences are ordinary. The more useful figures are for "is this sentence one of the eight kinds?": ours finds **84%** of them, and **79%** of what it marks is right.
 
+Two cautions. Four model sizes were compared on this same test set, and their macro F1 differed by up to 2.6 points, so gaps that small between rows mean little. Some kinds are also rare: arbitration appears in only 7 test sentences.
+
 ## Decision
 
 - A linear model over runs of words and runs of letters, trained in Python and shipped as one JSON file. Letters matter: they connect "terminate", "terminating" and "termination".
