@@ -162,11 +162,11 @@ test('says why Claude could not read it', async ({ page }) => {
   await expect(page.getByRole('alert')).toHaveText('Anthropic did not accept this key.');
 });
 
-test('sends nothing anywhere unless asked', async ({ page }) => {
+test('sends nothing anywhere unless asked', async ({ page, baseURL }) => {
   const outside: string[] = [];
   page.on('request', (request) => {
-    const { hostname, protocol } = new URL(request.url());
-    if (protocol.startsWith('http') && hostname !== 'localhost') outside.push(request.url());
+    const { origin, protocol } = new URL(request.url());
+    if (protocol.startsWith('http') && origin !== baseURL) outside.push(request.url());
     if (request.method() !== 'GET') outside.push(request.url());
   });
   await page.reload();
