@@ -2,6 +2,8 @@
 
 **See what a contract is hiding.** Drop one in and the risky lines light up, with the exact words, a plain explanation and a question to ask before you sign.
 
+**[Open fine-print-xray.vercel.app](https://fine-print-xray.vercel.app)**
+
 [![CI](https://github.com/zohad1/fine-print-xray/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/zohad1/fine-print-xray/actions/workflows/ci.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-0e2433)](LICENSE)
 
